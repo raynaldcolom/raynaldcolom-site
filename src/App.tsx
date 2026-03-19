@@ -12,6 +12,7 @@ import { Shop } from '@/sections/Shop';
 import { Contact } from '@/sections/Contact';
 import { Footer } from '@/sections/Footer';
 import Admin from '@/pages/Admin';
+import Bookers from '@/pages/Bookers';
 import './App.css';
 
 function GrainOverlay() {
@@ -27,10 +28,14 @@ function SectionLoader() {
 }
 
 function App() {
-  const isAdmin = window.location.pathname === '/admin';
+  const path = window.location.pathname;
 
-  if (isAdmin) {
+  if (path === '/admin') {
     return <Admin />;
+  }
+
+  if (path === '/bookers') {
+    return <Bookers />;
   }
 
   return (
