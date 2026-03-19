@@ -1,0 +1,204 @@
+{
+  "nav": {
+    "about": "Biografia",
+    "constellations": "Constellations",
+    "video": "Vídeo",
+    "rayzup": "Rayzup",
+    "live": "Concerts",
+    "press": "Premsa",
+    "discography": "Discografia",
+    "shop": "Botiga",
+    "contact": "Contacte"
+  },
+  "hero": {
+    "newAlbum": "Nou Àlbum Ja Disponible",
+    "subtitle": "Trompetista francocatalà explorant els espais entre jazz, flamenc i improvisació còsmica.",
+    "stream": "Escoltar Constellations",
+    "instagram": "Instagram",
+    "featuring": "Amb",
+    "recognition": "Reconeixement",
+    "choc": "Choc Jazz Magazine"
+  },
+  "about": {
+    "title": "Biografia",
+    "heading": "Un dels Trompetistes Més Distintius d'Europa",
+    "photoCredit": "Fotografia per Agustina Arán",
+    "p1": "Raynald Colom ha estat reconegut des de la seva joventut per llegendes com Clark Terry, Roy Hargrove i Jerry González, amb qui va mantenir una relació estreta durant els seus anys a Madrid.",
+    "p2": "És un dels trompetistes més distintius de l'escena europea actual, amb una carrera que inclou col·laboracions amb David Sánchez, Greg Osby, Jesse Davis, Eric McPherson, Omer Avital, Dafnis Prieto, Mulgrew Miller i Nicholas Payton en un homenatge a Sketches of Spain dirigit per Bob Belden.",
+    "p3": "Artista profundament eclèctic, Colom ha treballat amb figures destacades del flamenc incloent Vicente Amigo, Carles Benavent, Jorge Pardo, Chicuelo, Duquende, Antonio Serrano i Rosario La Tremendita, i va formar part de la gira Clandestino de Manu Chao."
+  },
+  "constellations": {
+    "newAlbum": "Nou Àlbum",
+    "title": "Constellations",
+    "featuring": "Amb Diego Amador, Joe Sanders, Greg Hutchinson, Kike Terrón i quartet de corda de Barcelona",
+    "p1": "Nascut en part d'una conversa improvisada a la Fundació Miró de Barcelona sobre el \"miroglif\"—un llenguatge visual que cal aprendre a llegir—i sobre les sinestèsies entre pintura i música.",
+    "p2": "D'aquesta espurna creativa, el disc explora creuaments inèdits de gèneres: jazz i buleria, música contemporània i groove.",
+    "listen": "Escoltar"
+  },
+  "makingOf": {
+    "behindScenes": "Darrere les Càmeres",
+    "title": "La Creació de Constellations",
+    "description": "Endinsa't en el procés creatiu darrere de Constellations, el nou àlbum del virtuós de la trompeta Raynald Colom. Aquest vídeo darrere les càmeres explora les sessions d'enregistrament, els arranjaments de corda i les col·laboracions que van donar forma a l'àlbum.",
+    "watch": "Veure a YouTube",
+    "studio": "Studios de Paradis, Royat, França"
+  },
+  "rayzup": {
+    "subtitle": "Música de Cinema • Exploracions Rítmiques • Obres Visuals",
+    "filmScoring": "Banda Sonora Original",
+    "filmTitle": "Esmorza amb Mi",
+    "directedBy": "Dirigida per Ivan Morales",
+    "featuredTracks": "Temes Destacats",
+    "filmClip": "Escena de la pel·lícula",
+    "watchScene": "Veure Escena",
+    "directorQuote": "Perquè no hi ha major aspiració que viure dins d'una melodia de Raynald Colom.",
+    "director": "Ivan Morales, Director",
+    "project3io": "Projecte Destacat",
+    "project3ioTitle": "3io",
+    "quote1": "3io és un projecte fonamentalment rítmic. Amb Benítez i Meléndez com a fonament, el grup barreja la cultura jazz tradicional amb fortes influències de Hip Hop i Soul.",
+    "quote1Author": "Carlos Perez Cruz, El Club de Jazz",
+    "quote2": "Pocs bufadors tenen tant flow com Raynald, poques trompetes tenen un so tan impregnat de blues.",
+    "videoTitle": "3io toca \"Sailin' On\" de Bad Brains",
+    "visualWorks": "Obres Visuals",
+    "wholenessTitle": "Wholeness",
+    "videoArt": "Art Vídeo",
+    "wholenessDesc": "Una exploració de paisatges sonors i visuals, unint l'art d'imatge contemporani amb textures de trompeta improvisades."
+  },
+  "live": {
+    "onTour": "De Gira",
+    "title": "Dates de Concerts",
+    "tour2026": "Gira Constellations 2026",
+    "moreDates": "Més dates per anunciar",
+    "reserve": "Reservar",
+    "tickets": "Entrades",
+    "onSaleSoon": "Properament",
+    "tba": "Per confirmar",
+    "guest": "Invitat",
+    "specialProject": "Projecte Especial",
+    "festival": "Festival"
+  },
+  "press": {
+    "title": "Premsa",
+    "heading": "Aclamació Crítica",
+    "alsoFeatured": "També destacat a",
+    "quote1": "Amb 47 anys, aquest notable trompetista francocatalà—treballant en estreta col·laboració amb el pianista andalús Diego Amador—lliura Constellations, el seu setè àlbum, amb totes les característiques d'una obra mestra.",
+    "quote1Source": "Jazz Magazine",
+    "quote1Award": "Album CHOC",
+    "quote2": "Vull comentar la urgència terrenal i l'ànima vocalitzant del joc de trompeta de Raynald Colom. El seu so està impregnat del carisma del 'Cante Jondo' que li correspon a un home de Barcelona…",
+    "quote2Source": "Wynton Marsalis",
+    "quote3": "…Una força d'esperit i sentiment…",
+    "quote3Source": "DownBeat Magazine",
+    "quote4": "…Un trompetista simplement excel·lent...",
+    "quote4Source": "JazzWise"
+  },
+  "discography": {
+    "title": "Discografia",
+    "heading": "Àlbums i Gravacions",
+    "listen": "Escoltar",
+    "viewAll": "Veure Tot a Bandcamp",
+    "albums": {
+      "constellations": {
+        "title": "Constellations",
+        "year": "2025",
+        "description": "Setè àlbum amb Diego Amador, explorant creuaments de jazz i flamenc"
+      },
+      "rayzup": {
+        "title": "RAYZUP!",
+        "year": "2023",
+        "description": "Banda sonora original de la pel·lícula Esmorza amb Mi"
+      },
+      "3io": {
+        "title": "3io",
+        "year": "2021",
+        "description": "Exploracions rítmiques barrejant jazz, hip hop i soul"
+      },
+      "insight": {
+        "title": "Insight",
+        "year": "2019",
+        "description": "Gravacions en quartet explorant territoris del jazz contemporani"
+      },
+      "birth": {
+        "title": "Birth of a Ritual",
+        "year": "2017",
+        "description": "Un viatge a través de tradicions musicals mediterrànies i africanes"
+      },
+      "canto": {
+        "title": "Canto",
+        "year": "2015",
+        "description": "Fusió flamenc-jazz amb convidats especials"
+      }
+    }
+  },
+  "shop": {
+    "title": "Botiga",
+    "heading": "Merchandising",
+    "comingSoon": "Properament",
+    "notifyMe": "Aviseu-me",
+    "categories": {
+      "vinyl": "Vinils",
+      "apparel": "Roba",
+      "accessories": "Accessoris"
+    },
+    "products": {
+      "constellations_vinyl": {
+        "name": "Constellations - Vinil Edició Limitada",
+        "price": "35,00 €",
+        "description": "Vinil 180g amb funda gatefold i art exclusiu"
+      },
+      "constellations_cd": {
+        "name": "Constellations - CD",
+        "price": "15,00 €",
+        "description": "Digipack amb llibret de 16 pàgines"
+      },
+      "tshirt": {
+        "name": "Samarreta Logo RC",
+        "price": "30,00 €",
+        "description": "Cotó premium, disponible en negre i bordeus"
+      },
+      "hoodie": {
+        "name": "Dessuadora Constellations",
+        "price": "55,00 €",
+        "description": "Cotó gruixut amb logo brodat"
+      },
+      "poster": {
+        "name": "Pòster Gira 2026",
+        "price": "25,00 €",
+        "description": "Serigrafia edició limitada, signada"
+      },
+      "mug": {
+        "name": "Tassa Ceràmica RC",
+        "price": "18,00 €",
+        "description": "Ceràmica artesanal amb detall daurat"
+      }
+    }
+  },
+  "newsletter": {
+    "title": "Mantingues-te Connectat",
+    "subtitle": "Subscriu-te per a actualitzacions exclusives, accés anticipat a entrades i contingut darrere les càmeres.",
+    "placeholder": "Introdueix el teu email",
+    "subscribe": "Subscriure's",
+    "success": "Gràcies per subscriure't!",
+    "privacy": "Respectem la teva privacitat. Cancel·la quan vulguis."
+  },
+  "contact": {
+    "title": "Contacte",
+    "heading": "Posa't en Contacte",
+    "press": "Premsa i General",
+    "booking": "Booking",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Missatge",
+    "send": "Enviar",
+    "sending": "Enviant...",
+    "success": "Gràcies! El teu missatge ha estat enviat."
+  },
+  "footer": {
+    "copyright": "© 2025 Raynald Colom. Tots els drets reservats.",
+    "photoCredit": "Fotografia per Agustina Arán"
+  },
+  "language": {
+    "en": "English",
+    "fr": "Français",
+    "es": "Español",
+    "ca": "Català"
+  }
+}

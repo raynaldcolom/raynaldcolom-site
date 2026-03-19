@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 2%;
+    --foreground: 0 0% 96%;
+    --card: 0 0% 4%;
+    --card-foreground: 0 0% 96%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 346 58% 27%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 7%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 40 43% 60%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 40 43% 60%;
+    --radius: 0.25rem;
+    
+    --rc-black: #050505;
+    --rc-dark: #0a0a0a;
+    --rc-burgundy: #6b1c2e;
+    --rc-gold: #c9a66b;
+    --rc-gray: #111111;
+    --rc-light: #f5f5f5;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-[#050505] text-[#f5f5f5] antialiased;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .hero-text {
+    font-size: clamp(3rem, 12vw, 10rem);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+  }
+  
+  .nav-link {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+  }
+  
+  .hover-line {
+    position: relative;
+  }
+  
+  .hover-line::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: #c9a66b;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .hover-line:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  
+  .img-reveal {
+    clip-path: inset(0 100% 0 0);
+  }
+  
+  .text-reveal {
+    overflow: hidden;
+    display: block;
+  }
+  
+  .text-reveal span {
+    display: block;
+    transform: translateY(100%);
+  }
+  
+  .grain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  }
+  
+  .form-status {
+    padding: 1rem;
+    border-radius: 4px;
+    margin-top: 1rem;
+  }
+  
+  .form-status.success {
+    background: rgba(201, 166, 107, 0.2);
+    color: #c9a66b;
+  }
+  
+  .form-status.error {
+    background: rgba(107, 28, 46, 0.3);
+    color: #ff6b6b;
+  }
+}
+
+@layer utilities {
+  .text-rc-gold {
+    color: #c9a66b;
+  }
+  
+  .text-rc-burgundy {
+    color: #6b1c2e;
+  }
+  
+  .bg-rc-black {
+    background-color: #050505;
+  }
+  
+  .bg-rc-dark {
+    background-color: #0a0a0a;
+  }
+  
+  .bg-rc-burgundy {
+    background-color: #6b1c2e;
+  }
+  
+  .bg-rc-gray {
+    background-color: #111111;
+  }
+  
+  .border-rc-gold {
+    border-color: #c9a66b;
+  }
+  
+  .border-rc-burgundy {
+    border-color: #6b1c2e;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a66b;
+}
+
+/* Selection */
+::selection {
+  background: rgba(201, 166, 107, 0.3);
+  color: #f5f5f5;
+}
